@@ -1,0 +1,17 @@
+{
+  "name": "dgt-payment-gateway-escrow-rules",
+  "displayName": "Quy trình tích hợp trung gian thanh toán và cơ chế giữ tiền hộ người bán",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dgt-payment-gateway-escrow-rules",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Quy trình tích hợp trung gian thanh toán và cơ chế giữ tiền hộ người bán - Thiết kế luồng tích hợp Cổng thanh toán / Ví điện tử được Ngân hàng Nhà nước cấp | AI Skill Luật Số & Dữ liệu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill dgt-payment-gateway-escrow-rules cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho dgt-payment-gateway-escrow-rules"
+  ]
+}
